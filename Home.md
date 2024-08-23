@@ -14,4 +14,5 @@ Welcome to the appium- wiki!
 
 # 2、安装appium
 `npm uninstall -g appium`
+
 `npm i -g appium`
